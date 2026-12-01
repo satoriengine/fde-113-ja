@@ -1,0 +1,7 @@
+body { font-family: sans-serif; margin: 1.5em; max-width: 900px; }
+label { display: block; margin: .4em 0; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ccc; padding: .3em .5em; text-align: left; }
+#message { font-weight: bold; }
+.error { color: #c00; }
+.ok { color: #070; }

@@ -1,0 +1,17 @@
+{
+  "name": "room-reservation",
+  "version": "1.0.0",
+  "description": "会議室の予約（演習用）",
+  "main": "src/server.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
